@@ -7,13 +7,13 @@
 Summary:	Math::BigInt::Pari - use Math::Pari for Math::BigInt routines
 Summary(pl.UTF-8):	Math::BigInt::Pari - wykorzystanie Math::Pari do funkcji Math::BigInt
 Name:		perl-Math-BigInt-Pari
-Version:	1.17
-Release:	2
+Version:	1.3016
+Release:	1
 # same as perl
 License:	GPL v1+ or Artistic
 Group:		Development/Languages/Perl
 Source0:	http://www.cpan.org/modules/by-module/Math/%{pdir}-%{pnam}-%{version}.tar.gz
-# Source0-md5:	3409cef13c47ec2b6c94ad1ac0f7bce3
+# Source0-md5:	5081b2c5d80a540c4bde507067c418b1
 URL:		http://search.cpan.org/dist/Math-BigInt-Pari/
 BuildRequires:	perl-Math-BigInt >= 1.997
 BuildRequires:	perl-Math-Pari >= 2.010709
